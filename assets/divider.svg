@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 4" preserveAspectRatio="none" width="1000" height="4">
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#000000"/>
-      <stop offset="0.35" stop-color="#3b0764"/>
-      <stop offset="0.5" stop-color="#a855f7"/>
-      <stop offset="0.65" stop-color="#3b0764"/>
-      <stop offset="1" stop-color="#000000"/>
+      <stop offset="0" stop-color="#2e1065"/>
+      <stop offset="0.35" stop-color="#7c3aed"/>
+      <stop offset="0.5" stop-color="#fbbf24"/>
+      <stop offset="0.65" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#2e1065"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="2000 0" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>

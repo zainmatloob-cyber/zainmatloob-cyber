@@ -7,21 +7,21 @@
       <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#c026d3" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#c026d3" stop-opacity="0"/>
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="nameFill" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.5" stop-color="#c084fc"/>
-      <stop offset="1" stop-color="#7c3aed"/>
+      <stop offset="0" stop-color="#fff7d6"/>
+      <stop offset="0.5" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#d4af37"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
 
     <linearGradient id="barFill" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#000000"/>
-      <stop offset="0.5" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#000000"/>
+      <stop offset="0" stop-color="#2e1065"/>
+      <stop offset="0.5" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#2e1065"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
 
@@ -35,9 +35,9 @@
 
     <style>
       .edge { stroke: #a855f7; stroke-width: 1.4; stroke-opacity: .55; stroke-dasharray: 6 10; animation: flow 2.4s linear infinite; }
-      .node { fill: #d8b4fe; animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .node { fill: #fbbf24; animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
       .n2 { animation-delay: .5s; } .n3 { animation-delay: 1s; } .n4 { animation-delay: 1.5s; } .n5 { animation-delay: 2s; }
-      .star { fill: #e9d5ff; animation: twinkle 4s ease-in-out infinite; }
+      .star { fill: #fde68a; animation: twinkle 4s ease-in-out infinite; }
       .s2 { animation-delay: 1.3s; } .s3 { animation-delay: 2.6s; }
       .rise { animation: rise 1.2s ease-out both; }
       .rise2 { animation: rise 1.2s ease-out .35s both; }
@@ -71,7 +71,7 @@
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="1200" height="300" fill="#000000"/>
+    <rect width="1200" height="300" fill="#160a2b"/>
 
     <circle cx="220" cy="60" r="380" fill="url(#glowA)">
       <animate attributeName="cx" values="220;420;220" dur="14s" repeatCount="indefinite"/>
@@ -98,11 +98,11 @@
     <use xlink:href="#net" href="#net" transform="translate(1200 0) scale(-1 1)"/>
 
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
-      <text x="600" y="138" font-size="58" font-weight="700" fill="#a855f7" opacity="0.7" filter="url(#blur)">Muhammad Zain Matloob</text>
+      <text x="600" y="138" font-size="58" font-weight="700" fill="#fbbf24" opacity="0.4" filter="url(#blur)">Muhammad Zain Matloob</text>
       <text class="rise" x="600" y="138" font-size="58" font-weight="700" fill="url(#nameFill)">Muhammad Zain Matloob</text>
       <text class="rise2" x="600" y="186" font-size="22" font-weight="600" fill="#e9d5ff" letter-spacing="1.5">AI Developer  |  AI Automation  |  Multi-Agent Systems</text>
     </g>
-    <text class="rise3" x="600" y="232" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#a78bfa">&gt; n8n · MCP · Docker · FastAPI · Python<tspan class="cursor" fill="#d8b4fe"> ▋</tspan></text>
+    <text class="rise3" x="600" y="232" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#fbbf24">&gt; n8n · MCP · Docker · FastAPI · Python<tspan class="cursor" fill="#fde68a"> ▋</tspan></text>
 
     <rect x="0" y="296" width="1200" height="4" fill="url(#barFill)"/>
   </g>
