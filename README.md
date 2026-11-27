@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:2e1065,100:7c3aed&height=230&section=header&text=Muhammad%20Zain%20Matloob&fontSize=44&fontColor=f5f3ff&fontAlignY=36&desc=AI%20Developer%20%7C%20AI%20Automation%20%7C%20Multi-Agent%20Systems&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Muhammad Zain Matloob — AI Developer | AI Automation | Multi-Agent Systems" />
+<img src="assets/header.svg" width="100%" alt="Muhammad Zain Matloob — AI Developer | AI Automation | Multi-Agent Systems" />
 
 <a href="https://github.com/zainmatloob-cyber">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Zain+%F0%9F%91%8B;AI+Developer;AI+Automation+with+n8n+%26+MCP;Building+Multi-Agent+Systems;Creating+CyberSleuth+%F0%9F%94%90" alt="Typing animation: AI Developer, AI Automation, Multi-Agent Systems" />
