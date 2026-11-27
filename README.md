@@ -69,19 +69,6 @@ I'm an Artificial Intelligence undergraduate at **Bahria University, Pakistan**,
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zainmatloob-cyber&show_icons=true&hide_border=true&bg_color=2b0a12&title_color=d4af37&icon_color=d4af37&text_color=f5e6c8&ring_color=d4af37" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainmatloob-cyber&layout=compact&hide_border=true&bg_color=2b0a12&title_color=d4af37&text_color=f5e6c8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=zainmatloob-cyber&hide_border=true&background=2b0a12&ring=d4af37&fire=d4af37&currStreakNum=f5e6c8&sideNums=f5e6c8&currStreakLabel=d4af37&sideLabels=d4af37&dates=c9a98f&stroke=800020" alt="GitHub streak" />
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
-
 <div align="center">
 
 ## 🤝 Let's Connect
