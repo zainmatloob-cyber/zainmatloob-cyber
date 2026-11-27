@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 284" width="920" height="284" role="img" aria-label="Tech stack: LANGUAGES: Python, C++, JavaScript, SQL; AI / ML: Machine Learning, NLP, Multi-Agent Systems, NumPy, Pandas; AUTOMATION: n8n, MCP Servers; WEB: FastAPI, React, Streamlit, PostgreSQL; TOOLS: Docker, Git, GitHub, VS Code, Jupyter">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b0a12"/>
+      <stop offset="1" stop-color="#5c0a1e"/>
+    </linearGradient>
+    <style>
+      .label { font: 700 12px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #e6c35c; letter-spacing: 2.5px; }
+      .name { font: 600 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #fff8e7; }
+      .pill { fill: #1a0508; stroke: #d4af37; stroke-opacity: .45; }
+      .dot { fill: #e6c35c; animation: glow 2.6s ease-in-out infinite; }
+      .row { animation: slide .8s ease-out both; }
+      @keyframes glow { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+      @keyframes slide { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: translateX(0); } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="282" rx="16" fill="url(#card)" stroke="#d4af37" stroke-opacity=".4"/>
+  <g class="row" style="animation-delay:0.00s">
+    <text class="label" x="30" y="50">LANGUAGES</text>
+    <rect class="pill" x="165" y="30" width="97" height="32" rx="16"/>
+    <circle class="dot" cx="181" cy="46" r="3" style="animation-delay:0.0s"/>
+    <text class="name" x="193" y="51">Python</text>
+    <rect class="pill" x="272" y="30" width="70" height="32" rx="16"/>
+    <circle class="dot" cx="288" cy="46" r="3" style="animation-delay:0.4s"/>
+    <text class="name" x="300" y="51">C++</text>
+    <rect class="pill" x="352" y="30" width="132" height="32" rx="16"/>
+    <circle class="dot" cx="368" cy="46" r="3" style="animation-delay:0.8s"/>
+    <text class="name" x="380" y="51">JavaScript</text>
+    <rect class="pill" x="494" y="30" width="70" height="32" rx="16"/>
+    <circle class="dot" cx="510" cy="46" r="3" style="animation-delay:1.2s"/>
+    <text class="name" x="522" y="51">SQL</text>
+  </g>
+  <g class="row" style="animation-delay:0.12s">
+    <text class="label" x="30" y="98">AI / ML</text>
+    <rect class="pill" x="165" y="78" width="185" height="32" rx="16"/>
+    <circle class="dot" cx="181" cy="94" r="3" style="animation-delay:1.6s"/>
+    <text class="name" x="193" y="99">Machine Learning</text>
+    <rect class="pill" x="360" y="78" width="70" height="32" rx="16"/>
+    <circle class="dot" cx="376" cy="94" r="3" style="animation-delay:2.0s"/>
+    <text class="name" x="388" y="99">NLP</text>
+    <rect class="pill" x="440" y="78" width="211" height="32" rx="16"/>
+    <circle class="dot" cx="456" cy="94" r="3" style="animation-delay:0.0s"/>
+    <text class="name" x="468" y="99">Multi-Agent Systems</text>
+    <rect class="pill" x="661" y="78" width="88" height="32" rx="16"/>
+    <circle class="dot" cx="677" cy="94" r="3" style="animation-delay:0.4s"/>
+    <text class="name" x="689" y="99">NumPy</text>
+    <rect class="pill" x="759" y="78" width="97" height="32" rx="16"/>
+    <circle class="dot" cx="775" cy="94" r="3" style="animation-delay:0.8s"/>
+    <text class="name" x="787" y="99">Pandas</text>
+  </g>
+  <g class="row" style="animation-delay:0.24s">
+    <text class="label" x="30" y="146">AUTOMATION</text>
+    <rect class="pill" x="165" y="126" width="70" height="32" rx="16"/>
+    <circle class="dot" cx="181" cy="142" r="3" style="animation-delay:1.2s"/>
+    <text class="name" x="193" y="147">n8n</text>
+    <rect class="pill" x="245" y="126" width="141" height="32" rx="16"/>
+    <circle class="dot" cx="261" cy="142" r="3" style="animation-delay:1.6s"/>
+    <text class="name" x="273" y="147">MCP Servers</text>
+  </g>
+  <g class="row" style="animation-delay:0.36s">
+    <text class="label" x="30" y="194">WEB</text>
+    <rect class="pill" x="165" y="174" width="106" height="32" rx="16"/>
+    <circle class="dot" cx="181" cy="190" r="3" style="animation-delay:2.0s"/>
+    <text class="name" x="193" y="195">FastAPI</text>
+    <rect class="pill" x="281" y="174" width="88" height="32" rx="16"/>
+    <circle class="dot" cx="297" cy="190" r="3" style="animation-delay:0.0s"/>
+    <text class="name" x="309" y="195">React</text>
+    <rect class="pill" x="379" y="174" width="123" height="32" rx="16"/>
+    <circle class="dot" cx="395" cy="190" r="3" style="animation-delay:0.4s"/>
+    <text class="name" x="407" y="195">Streamlit</text>
+    <rect class="pill" x="512" y="174" width="132" height="32" rx="16"/>
+    <circle class="dot" cx="528" cy="190" r="3" style="animation-delay:0.8s"/>
+    <text class="name" x="540" y="195">PostgreSQL</text>
+  </g>
+  <g class="row" style="animation-delay:0.48s">
+    <text class="label" x="30" y="242">TOOLS</text>
+    <rect class="pill" x="165" y="222" width="97" height="32" rx="16"/>
+    <circle class="dot" cx="181" cy="238" r="3" style="animation-delay:1.2s"/>
+    <text class="name" x="193" y="243">Docker</text>
+    <rect class="pill" x="272" y="222" width="70" height="32" rx="16"/>
+    <circle class="dot" cx="288" cy="238" r="3" style="animation-delay:1.6s"/>
+    <text class="name" x="300" y="243">Git</text>
+    <rect class="pill" x="352" y="222" width="97" height="32" rx="16"/>
+    <circle class="dot" cx="368" cy="238" r="3" style="animation-delay:2.0s"/>
+    <text class="name" x="380" y="243">GitHub</text>
+    <rect class="pill" x="459" y="222" width="106" height="32" rx="16"/>
+    <circle class="dot" cx="475" cy="238" r="3" style="animation-delay:0.0s"/>
+    <text class="name" x="487" y="243">VS Code</text>
+    <rect class="pill" x="575" y="222" width="106" height="32" rx="16"/>
+    <circle class="dot" cx="591" cy="238" r="3" style="animation-delay:0.4s"/>
+    <text class="name" x="603" y="243">Jupyter</text>
+  </g>
+</svg>

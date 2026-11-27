@@ -30,65 +30,9 @@ I'm an Artificial Intelligence undergraduate at **Bahria University, Pakistan**,
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
 
-## 💼 Experience
-
-### 🔴 AI Automation Trainee · Arclat AI
-
-![Sep 2026 – Present](https://img.shields.io/badge/Sep%202026-Present-d4af37?style=flat-square&labelColor=6b0f24)
-![Current](https://img.shields.io/badge/●-Current-d4af37?style=flat-square&labelColor=6b0f24)
-
-- Learning to design and develop automated workflows using n8n.
-- Exploring Model Context Protocol (MCP), MCP server development, and tool integration.
-- Learning Docker for application containerization and development environments.
-- Exploring integrations between AI tools, external services, and automation workflows.
-
-### 🟡 AI / Machine Learning Intern · FlyRank AI
-
-![Jul 2026 – Sep 2026](https://img.shields.io/badge/Jul%202026-Sep%202026-d4af37?style=flat-square&labelColor=6b0f24)
-
-- Gained practical exposure to machine learning workflows and applied AI development.
-- Worked on ML research questions and machine learning task-framing exercises.
-- Explored practical applications of AI/ML concepts through structured technical tasks.
-
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
-
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-**Languages & Data**
-
-![Python](https://img.shields.io/badge/Python-6b0f24?style=for-the-badge&logo=python&logoColor=e6c35c)
-![C++](https://img.shields.io/badge/C++-6b0f24?style=for-the-badge&logo=cplusplus&logoColor=e6c35c)
-![JavaScript](https://img.shields.io/badge/JavaScript-6b0f24?style=for-the-badge&logo=javascript&logoColor=e6c35c)
-![SQL](https://img.shields.io/badge/SQL-6b0f24?style=for-the-badge&logo=mysql&logoColor=e6c35c)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6b0f24?style=for-the-badge&logo=postgresql&logoColor=e6c35c)
-![NumPy](https://img.shields.io/badge/NumPy-6b0f24?style=for-the-badge&logo=numpy&logoColor=e6c35c)
-![Pandas](https://img.shields.io/badge/Pandas-6b0f24?style=for-the-badge&logo=pandas&logoColor=e6c35c)
-
-**AI & Automation**
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6b0f24?style=for-the-badge&logo=scikitlearn&logoColor=e6c35c)
-![NLP](https://img.shields.io/badge/NLP-6b0f24?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-6b0f24?style=for-the-badge&logo=n8n&logoColor=e6c35c)
-![MCP Servers](https://img.shields.io/badge/MCP%20Servers-6b0f24?style=for-the-badge&logo=modelcontextprotocol&logoColor=e6c35c)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-6b0f24?style=for-the-badge)
-
-**Backend & Frameworks**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-6b0f24?style=for-the-badge&logo=fastapi&logoColor=e6c35c)
-![React](https://img.shields.io/badge/React-6b0f24?style=for-the-badge&logo=react&logoColor=e6c35c)
-![Streamlit](https://img.shields.io/badge/Streamlit-6b0f24?style=for-the-badge&logo=streamlit&logoColor=e6c35c)
-
-**Infrastructure & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-6b0f24?style=for-the-badge&logo=docker&logoColor=e6c35c)
-![Git](https://img.shields.io/badge/Git-6b0f24?style=for-the-badge&logo=git&logoColor=e6c35c)
-![GitHub](https://img.shields.io/badge/GitHub-6b0f24?style=for-the-badge&logo=github&logoColor=e6c35c)
-![VS Code](https://img.shields.io/badge/VS%20Code-6b0f24?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-6b0f24?style=for-the-badge&logo=jupyter&logoColor=e6c35c)
-
-</div>
+<img src="assets/stack.svg" width="100%" alt="Tech stack — Languages: Python, C++, JavaScript, SQL. AI / ML: Machine Learning, NLP, Multi-Agent Systems, NumPy, Pandas. Automation: n8n, MCP Servers. Web: FastAPI, React, Streamlit, PostgreSQL. Tools: Docker, Git, GitHub, VS Code, Jupyter." />
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
 
@@ -122,17 +66,6 @@ I'm an Artificial Intelligence undergraduate at **Bahria University, Pakistan**,
 | 📈 **Suicide Trend Analysis** | Data analysis and demographic risk visualization system. | Python, Pandas, Streamlit |
 | 🌊 **Multi-Agent Flood Rescue** | Reinforcement learning research project involving collaborative rescue robots. | Python, MAPPO, MARL |
 | 🍿 **Netflix Movie Recommender** | Content-based movie recommendation system. | Python, TF-IDF, Scikit-learn |
-
-<img src="assets/divider.svg" width="100%" height="4" alt="" />
-
-## 🎓 Education & Certifications
-
-**BS in Artificial Intelligence** — Bahria University &nbsp;·&nbsp; *2024 – 2028 (Expected)*
-
-| Certification | Issuer | Verify |
-|---|---|---|
-| 🏅 Introduction to Model Context Protocol | Claude Academy | [![Verify](https://img.shields.io/badge/Verify-Certificate-d4af37?style=flat-square&labelColor=6b0f24)](https://academy.claude.com/verify/8b133d9b3e4eff4d6d74dd49e6a7a0e1) |
-| 🏅 Model Context Protocol: Advanced Topics | Claude Academy | [![Verify](https://img.shields.io/badge/Verify-Certificate-d4af37?style=flat-square&labelColor=6b0f24)](https://academy.claude.com/verify/9bfab3524b4757fa46c4c4fea7fad666) |
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
 
