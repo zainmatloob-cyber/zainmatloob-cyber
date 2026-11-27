@@ -145,8 +145,6 @@ I'm an Artificial Intelligence undergraduate at **Bahria University, Pakistan**,
 
 <img src="https://streak-stats.demolab.com?user=zainmatloob-cyber&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zainmatloob-cyber&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-
 </div>
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
